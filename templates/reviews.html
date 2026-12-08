@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="wrap">
+  <h1 class="title">Отзывы</h1>
+  <div class="reviews">
+    {% for r in reviews %}
+    <article class="card review">
+      <b>{{ r.name }}</b>
+      <p class="order">Заказ: «{{ r.order }}»</p>
+      <p>{{ r.text }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

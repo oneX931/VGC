@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Услуги — В гостях у чистоты</title>
+<meta name="description" content="Оказываем полный спектр услуг клининга квартир и частных домов в Минске и области">
+<link rel="icon" href="static/img/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="static/style.css">
+<script>
+try{document.documentElement.dataset.theme=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){document.documentElement.dataset.theme="light"}
+if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("anim")
+</script>
+</head>
+<body data-demo style="--bg: url('static/img/services.jpg')">
+
+<div class="demo">Демонстрационная версия: заявки здесь не отправляются</div>
+
+<header class="head">
+  <a class="brand" href="index.html">
+    <img src="static/img/logo.svg" alt="">
+    <span>В гостях у чистоты</span>
+  </a>
+  <nav aria-label="Основное меню">
+    
+    <a href="index.html">Главная</a>
+    
+    <a href="services.html" aria-current="page">Услуги</a>
+    
+    <a href="faq.html">Популярные вопросы</a>
+    
+    <a href="reviews.html">Отзывы</a>
+    
+  </nav>
+  <div class="right">
+    <div class="contacts">
+      <div class="phones">
+        
+        <a href="tel:+375447273499">+375 44 727-34-99</a>
+        
+        <a href="tel:+375292586593">+375 29 258-65-93</a>
+        
+      </div>
+      <a class="insta" href="https://www.instagram.com/vgostyahuchistoty2?lqvp=MWp4ZHNpY3JxdGg2cQ==" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+    </div>
+    <button class="theme" type="button" aria-label="Сменить тему">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+    </button>
+    <button class="burger" type="button" aria-label="Меню" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+<main>
+
+<section class="wrap">
+  <h1 class="title">Наши виды услуг</h1>
+  <div class="tiles">
+    
+    <article class="card tile">
+      <h2>Поддерживающая уборка</h2>
+      <p class="price">от 100 р.</p>
+      <button class="btn" type="button" data-dialog="service-1">Подробнее</button>
+    </article>
+    <dialog id="service-1" aria-label="Поддерживающая уборка">
+      <div class="in">
+        <form method="dialog"><button class="close" aria-label="Закрыть">×</button></form>
+        <h2>Поддерживающая уборка</h2>
+        
+        
+        <ul><li>Сухая и влажная уборка горизонтальных открытых поверхностей до 1,8 м в высоту (мебель, подоконники, двери, розетки, выключатели, плинтуса, пол; мебель не двигаем)</li><li>Застилание кровати</li><li>Складываем вещи (небольшое количество)</li><li>Мытьё ванной, душевой кабины, сантехники</li><li>Очистка плиты / варочной панели от загрязнений</li><li>Очистка бытовой техники от пыли</li><li>Очистка рабочей зоны (фартук, кухонные шкафчики снаружи)</li><li>Мытьё посуды до 5 минут</li></ul>
+        
+        
+        <ul class="plist"><li><span>1-к квартира</span><b>100 р.</b></li><li><span>2-к квартира</span><b>120 р.</b></li><li><span>3-к квартира</span><b>140 р.</b></li><li><span>3-к и 2 санузла</span><b>160 р.</b></li><li><span>4-к и 1 санузел</span><b>180 р.</b></li><li><span>4-к и 2 санузла</span><b>200 р.</b></li></ul>
+        
+        
+      </div>
+    </dialog>
+    
+    <article class="card tile">
+      <h2>Уборка после ремонта</h2>
+      
+      <button class="btn" type="button" data-dialog="service-2">Подробнее</button>
+    </article>
+    <dialog id="service-2" aria-label="Уборка после ремонта">
+      <div class="in">
+        <form method="dialog"><button class="close" aria-label="Закрыть">×</button></form>
+        <h2>Уборка после ремонта</h2>
+        
+        
+        <ul><li>Удаляем следы краски, штукатурки, цементной пыли, бетонной крошки и других строительных смесей с использованием профессиональных пылесосов и специальных чистящих средств</li><li>Убираем пыль со всех поверхностей</li><li>Очищаем батареи, радиаторы и другие труднодоступные места от следов строительной пыли</li><li>Пылесосим и моем пол</li><li>Чистим и полируем двери специальными средствами</li><li>Убираем следы строительной пыли с корпусной мебели</li><li>Моем зеркальные и стеклянные поверхности</li></ul>
+        
+        <h3>Комнаты</h3>
+        <ul><li>Сухая и влажная уборка пола и всех доступных поверхностей</li><li>Удаление следов строительных смесей со всех поверхностей, в том числе мебели</li><li>Удаление плёнки с пола, окон, мебели</li><li>Мытьё зеркальных и стеклянных поверхностей</li><li>Удаление пыли, грязи и следов строительных материалов</li></ul>
+        
+        <h3>Кухня</h3>
+        <ul><li>Сухая и влажная уборка пола и всех доступных поверхностей</li><li>Удаление следов строительных смесей, бетонной крошки и прочих сложных загрязнений с использованием специальной техники и ручного инвентаря</li><li>Удаление строительной плёнки</li><li>Очистка стеклянных и зеркальных поверхностей</li><li>Сбор мусора</li><li>Чистка и полировка сантехники, смесителей</li></ul>
+        
+        <h3>Санузлы</h3>
+        <ul><li>Удаление строительной плёнки</li><li>Сухая и влажная очистка горизонтальных поверхностей</li></ul>
+        
+        
+        
+      </div>
+    </dialog>
+    
+    <article class="card tile">
+      <h2>Комплексная уборка кухни</h2>
+      <p class="price">от 300 р.</p>
+      <button class="btn" type="button" data-dialog="service-3">Подробнее</button>
+    </article>
+    <dialog id="service-3" aria-label="Комплексная уборка кухни">
+      <div class="in">
+        <form method="dialog"><button class="close" aria-label="Закрыть">×</button></form>
+        <h2>Комплексная уборка кухни</h2>
+        
+        <h3>Рабочая зона и стены</h3>
+        <ul><li>Мытьё столешницы, фартука и протирание стен от брызг жира и пыли</li><li>Очистка розеток, выключателей и дверных проёмов</li></ul>
+        
+        <h3>Кухонная мебель</h3>
+        <ul><li>Протирание фасадов шкафов и ящиков снаружи</li><li>Мытьё полок внутри</li><li>Протирание обеденного стола</li></ul>
+        
+        <h3>Бытовая техника</h3>
+        <ul><li>Удаление жира и нагара с плиты, духовки, микроволновки и вытяжки (включая фильтры/решётки)</li><li>Мытьё холодильника снаружи и внутри</li></ul>
+        
+        <h3>Мойка и посуда</h3>
+        <ul><li>Чистка раковины и смесителя от известкового и жирового налёта</li></ul>
+        
+        <h3>Пол, текстиль и мусор</h3>
+        <ul><li>Сбор и вынос мусора с заменой пакета</li><li>Сухая и влажная уборка пола и плинтусов</li><li>Мойка подоконника и радиатора</li></ul>
+        
+        
+        <p class="note">Стоимость зависит от метража кухни.</p>
+      </div>
+    </dialog>
+    
+    <article class="card tile">
+      <h2>Мойка окон и лоджий</h2>
+      <p class="price">от 20 р.</p>
+      <button class="btn" type="button" data-dialog="service-4">Подробнее</button>
+    </article>
+    <dialog id="service-4" aria-label="Мойка окон и лоджий">
+      <div class="in">
+        <form method="dialog"><button class="close" aria-label="Закрыть">×</button></form>
+        <h2>Мойка окон и лоджий</h2>
+        
+        
+        <ul class="plist"><li><span>Сезонная мойка стандартного окна (от атмосферных загрязнений)</span><b>от 20 р.</b></li><li><span>Мойка стандартного окна после ремонта</span><b>от 35 р.</b></li></ul>
+        
+        <p class="note">Окна при минусовой температуре снаружи не моем!</p>
+      </div>
+    </dialog>
+    
+    <article class="card tile">
+      <h2>Уборка офисов</h2>
+      <p class="price">от 0,75 р. за м²</p>
+      <button class="btn" type="button" data-dialog="service-5">Подробнее</button>
+    </article>
+    <dialog id="service-5" aria-label="Уборка офисов">
+      <div class="in">
+        <form method="dialog"><button class="close" aria-label="Закрыть">×</button></form>
+        <h2>Уборка офисов</h2>
+        
+        
+        <ul class="plist"><li><span>Поддерживающая уборка офисов и коммерческих объектов</span><b>от 0,75 р. за м²</b></li></ul>
+        
+        
+      </div>
+    </dialog>
+    
+  </div>
+  <details class="extras">
+    <summary class="btn">Дополнительные услуги</summary>
+    <div class="card">
+      <ul class="plist"><li><span>Духовой шкаф</span><b>от 60 р.</b></li><li><span>Холодильник</span><b>50 р.</b></li><li><span>Микроволновка</span><b>от 30 р.</b></li><li><span>Вытяжка</span><b>50 р.</b></li><li><span>Кухонные шкафчики (1 шт.)</span><b>5 р.</b></li><li><span>Помыть люстры</span><b>от 30 р.</b></li><li><span>Точечный светильник</span><b>от 5 р.</b></li><li><span>Повесить шторы (1 шт.)</span><b>от 15 р.</b></li><li><span>Протираем стены санузла</span><b>70 р.</b></li><li><span>Смена постельного белья</span><b>10 р.</b></li><li><span>Смена кошачьего лотка</span><b>10 р.</b></li><li><span>Уборка балкона</span><b>от 30 р.</b></li><li><span>Мойка обычных окон (2 створки стандартного размера)</span><b>20 р.</b></li><li><span>Жалюзи (1 шт.)</span><b>10 р.</b></li><li><span>Москитная сетка</span><b>5 р.</b></li><li><span>Мойка шкафа (пустой)</span><b>от 10 р.</b></li><li><span>Мойка шкафа (полный)</span><b>50 р.</b></li><li><span>Глажка</span><b>15 р. / 30 мин</b></li><li><span>Зеркало (при количестве более 2 шт.)</span><b>10 р. за шт.</b></li><li><span>Мойка натяжного потолка</span><b>от 6 р. за м²</b></li><li><span>Чистка швов пароочистителем</span><b>от 70 р. за 10 м²</b></li></ul>
+    </div>
+  </details>
+</section>
+
+</main>
+<script src="static/app.js" defer></script>
+</body>
+</html>

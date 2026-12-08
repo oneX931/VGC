@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="wrap">
+  <h1 class="title">Наши виды услуг</h1>
+  <div class="tiles">
+    {% for s in services %}
+    <article class="card tile">
+      <h2>{{ s.title }}</h2>
+      {% if s.price %}<p class="price">{{ s.price }}</p>{% endif %}
+      <button class="btn" type="button" data-dialog="service-{{ loop.index }}">Подробнее</button>
+    </article>
+    <dialog id="service-{{ loop.index }}" aria-label="{{ s.title }}">
+      <div class="in">
+        <form method="dialog"><button class="close" aria-label="Закрыть">×</button></form>
+        <h2>{{ s.title }}</h2>
+        {% for sec in s.sections %}
+        {% if sec.heading %}<h3>{{ sec.heading }}</h3>{% endif %}
+        <ul>{% for point in sec.points %}<li>{{ point }}</li>{% endfor %}</ul>
+        {% endfor %}
+        {% if s.prices %}
+        <ul class="plist">{% for p in s.prices %}<li><span>{{ p.name }}</span><b>{{ p.price }}</b></li>{% endfor %}</ul>
+        {% endif %}
+        {% if s.note %}<p class="note">{{ s.note }}</p>{% endif %}
+      </div>
+    </dialog>
+    {% endfor %}
+  </div>
+  <details class="extras">
+    <summary class="btn">Дополнительные услуги</summary>
+    <div class="card">
+      <ul class="plist">{% for e in extras %}<li><span>{{ e.name }}</span><b>{{ e.price }}</b></li>{% endfor %}</ul>
+    </div>
+  </details>
+</section>
+{% endblock %}

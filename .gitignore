@@ -1,0 +1,4 @@
+.env
+.venv/
+__pycache__/
+upload_to_github.sh

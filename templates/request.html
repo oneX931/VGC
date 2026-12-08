@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="wrap narrow">
+  <h1 class="title">Оставить заявку</h1>
+  <p class="lead">Укажите имя и номер телефона — мы свяжемся с вами.</p>
+  <form id="request-form" class="card form">
+    <label>Ваше имя
+      <input name="name" type="text" autocomplete="name" minlength="2" maxlength="60" required placeholder="Анна">
+    </label>
+    <label>Номер телефона
+      <input name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" required value="+375 " placeholder="+375 29 123-45-67">
+    </label>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn" type="submit">Отправить</button>
+    <p class="status" role="status"></p>
+  </form>
+</section>
+{% endblock %}

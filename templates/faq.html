@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="wrap">
+  <h1 class="title">Популярные вопросы</h1>
+  <div class="faq">
+    {% for q in faq %}
+    <details class="card qa">
+      <summary>{{ q.question }}</summary>
+      <div class="answer">
+        <p>{{ q.answer }}</p>
+        {% if q.points %}<ul>{% for point in q.points %}<li>{{ point }}</li>{% endfor %}</ul>{% endif %}
+      </div>
+    </details>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}
